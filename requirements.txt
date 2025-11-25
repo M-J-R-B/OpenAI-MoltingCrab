@@ -1,0 +1,14 @@
+# Computer Vision & Object Detection
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+
+# OpenAI API
+openai>=1.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Note: FFmpeg must be installed separately on your system for RTSP streaming
+# Windows: https://www.ffmpeg.org/download.html
+# Linux: sudo apt-get install ffmpeg
+# macOS: brew install ffmpeg
